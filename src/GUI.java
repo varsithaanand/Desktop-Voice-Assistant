@@ -15,7 +15,9 @@ public class GUI extends JFrame {
         setLocationRelativeTo(null);
 
         textArea = new JTextArea();
-        textArea.setText("Welcome!");
+        SpeechToText stt = new SpeechToText();
+        String command = stt.listen();
+        textArea.append("You said: " + command + "\n");
 
         startButton = new JButton("Start");
         stopButton = new JButton("Stop");
