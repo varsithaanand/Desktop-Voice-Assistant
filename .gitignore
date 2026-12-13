@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+notes.txt
+screenshots/
+.env
+.vscode/
+.idea/
