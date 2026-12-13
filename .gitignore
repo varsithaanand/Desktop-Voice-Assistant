@@ -1,5 +1,8 @@
 __pycache__/
 *.pyc
+build/
+dist/
+DesktopAssistant.spec
 notes.txt
 screenshots/
 .env
